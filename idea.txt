@@ -1,0 +1,7 @@
+this is what the flow should be
+
+1. youtube.com shows
+2. find all the cards
+3. find matching cards from the keywords
+4. Click on more option in each card
+5. click on "Dont recomment/Hide"

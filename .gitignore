@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.idea/
+.vscode/
+*.log
+credentials.json
+secrets.json
+private_key.pem
+.ulaa_yt_session/
+.ulaa_session/
